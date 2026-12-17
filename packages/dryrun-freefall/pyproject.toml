@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dryrun-freefall"
+version = "0.1.0"
+description = "Copy-on-Write dry-run sandbox wrapper, Tier-2 proxy, and commit gate hook for Freefall and local AI agents."
+readme = "../../README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+dryrun = "dryrun_freefall.freefall_hook:main"

@@ -1,0 +1,6 @@
+{
+  "name": "DryRun Sandbox Workbench",
+  "description": "Universal Copy-on-Write Dry-Run Sandbox Wrapper, Commit Gate Simulator, and CLI Starter Blueprint for Local AI Agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
